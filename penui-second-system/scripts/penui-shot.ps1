@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$Out = 'C:\Users\lenovo\adbpt\fw\shot.png',
     [string]$Adb = 'C:\Users\lenovo\adbpt\adb.exe',
     [string]$Serial = '',

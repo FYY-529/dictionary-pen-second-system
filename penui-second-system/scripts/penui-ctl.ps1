@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$Adb = 'C:\Users\lenovo\adbpt\adb.exe',
     [string]$Serial = '',
     [switch]$Open,

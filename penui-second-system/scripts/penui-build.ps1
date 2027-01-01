@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$Source = 'C:\Users\lenovo\adbpt\src\penui.c',
     [string]$Adb = 'C:\Users\lenovo\adbpt\adb.exe',
     [string]$Serial = '',
