@@ -106,6 +106,7 @@ adb -s <SERIAL> shell 'ls -l /dev/binder* /dev/hwbinder* /dev/ashmem* 2>&1; grep
 ## 按需读取参考
 
 - `references/device-profile.md`：第二支笔（YDPX7-2 / RK3562）实测路径、坐标与模块参数模板。
+- `references/adb-credentials.md`：各型号 ADB 密码兜底表、三支笔的实测状态与免密 root 做法（含明文，仅限私有仓库）。
 - `references/qq-voice.md`：QQ 常驻服务、状态文件、SDK 参数与语音脚本细节。
 - `references/troubleshooting.md`：黑屏、触摸死、闪屏、重复扫码的现场诊断与恢复步骤。
 - `references/visual-demos.md`：为演示/动效视频制作配图时的画面规范（可选）。
